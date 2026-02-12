@@ -5,4 +5,3 @@ if (num % 2 === 0) {
 } else {
     console.log("The number is odd");
 }
-    
